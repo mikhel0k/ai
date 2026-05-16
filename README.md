@@ -155,3 +155,4 @@ ai_test/
 
 MIT (по необходимости).
 # ai-brauser
+# ai
