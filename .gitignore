@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.browser_profile/
+trace.zip
+*.png
+logs/
